@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>【架空・教材】ミラージュ美容クリニック</title>
+<meta name="description" content="医療広告ガイドライン・薬機法の違反例を学ぶための架空の美容クリニックサイトです。実在しません。">
+<style>
+:root{
+  --bg:#fffaf7; --ink:#3a2a2a; --muted:#8a7272; --pink:#e8879c; --pink-d:#c9566f;
+  --gold:#c8a25a; --card:#ffffff; --line:#f1e2dc; --violet:#7b4bb7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:1.8}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+
+/* 教材であることの常時表示 */
+.edu{position:sticky;top:0;z-index:50;background:#1f1f1f;color:#fff;font-family:system-ui,sans-serif;font-size:13px}
+.edu .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:8px 16px}
+.edu strong{color:#ffd54a}
+.edu button{font:inherit;background:#ffd54a;color:#1f1f1f;border:0;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer}
+
+header.site{background:#fff;border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;gap:12px;flex-wrap:wrap}
+.logo{font-size:22px;letter-spacing:.12em;color:var(--pink-d)}
+.logo small{display:block;font-size:10px;letter-spacing:.3em;color:var(--gold)}
+nav a{margin-left:16px;font-size:14px;text-decoration:none;color:var(--muted)}
+.tel{font-family:system-ui,sans-serif;font-weight:700;color:var(--pink-d)}
+
+.hero{background:linear-gradient(135deg,#ffe3ea,#fff4e6 60%,#f6ecff);padding:64px 0 56px;text-align:center;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(26px,5vw,44px);margin:.2em 0;letter-spacing:.06em}
+.hero .lead{font-size:clamp(15px,2.4vw,19px);color:var(--muted)}
+.badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0}
+.badge{width:118px;height:118px;border-radius:50%;background:radial-gradient(circle,#fff6d8,#e7c779);border:3px solid #d9b25e;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:#6b4e12;font-weight:700;box-shadow:0 6px 18px rgba(200,162,90,.35)}
+.badge b{font-size:24px;line-height:1.1}
+.cta{display:inline-block;background:linear-gradient(90deg,var(--pink),var(--pink-d));color:#fff;text-decoration:none;padding:16px 38px;border-radius:999px;font-size:18px;font-weight:700;box-shadow:0 8px 20px rgba(201,86,111,.35);font-family:system-ui,sans-serif}
+.cta-note{font-size:12px;color:var(--muted);margin-top:8px}
+
+.campaign{background:var(--pink-d);color:#fff;text-align:center;padding:18px 16px;font-family:system-ui,sans-serif}
+.campaign .big{font-size:clamp(20px,4vw,32px);font-weight:900}
+.campaign .big em{font-style:normal;color:#ffe766;font-size:1.4em}
+.countdown{display:inline-block;background:#fff;color:var(--pink-d);border-radius:6px;padding:2px 10px;font-weight:900;margin-left:6px}
+
+section{padding:56px 0}
+h2{text-align:center;font-size:clamp(22px,3.6vw,30px);letter-spacing:.1em;margin:0 0 8px}
+h2 + .sub{text-align:center;color:var(--gold);letter-spacing:.3em;font-size:12px;margin-bottom:32px}
+
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;position:relative}
+.card h3{margin:.2em 0 .4em;color:var(--pink-d)}
+.price{font-family:system-ui,sans-serif}
+.price s{color:var(--muted);font-size:13px}
+.price b{font-size:26px;color:var(--pink-d)}
+
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
+.ba div{aspect-ratio:1/1;border-radius:10px;display:flex;align-items:flex-end;justify-content:center;font:700 12px system-ui,sans-serif;color:#fff;padding:6px;position:relative;overflow:hidden}
+.ba .before{background:linear-gradient(#b9a7a0,#8d7a73)}
+.ba .after{background:linear-gradient(#ffd3dc,#f39bb0)}
+.ba svg{position:absolute;inset:10% 20% 18%;width:60%;height:72%}
+
+.voice{display:flex;gap:14px;align-items:flex-start}
+.avatar{flex:0 0 56px;height:56px;border-radius:50%;background:linear-gradient(#ffd7e0,#f3a5b8);display:flex;align-items:center;justify-content:center;color:#fff;font:700 18px system-ui}
+.stars{color:#f2b01e;letter-spacing:2px}
+
+.sns{background:#fff;border:1px solid #dbdbdb;border-radius:12px;padding:14px;font-family:system-ui,sans-serif;font-size:14px}
+.sns .user{font-weight:700}
+.sns .tag{color:#2d6fd6}
+
+.doctor{display:grid;grid-template-columns:160px 1fr;gap:24px;align-items:center}
+.doctor .photo{aspect-ratio:3/4;border-radius:12px;background:linear-gradient(#efe4df,#d8c6be);display:flex;align-items:center;justify-content:center;color:#8a7272;font:12px system-ui}
+@media (max-width:600px){.doctor{grid-template-columns:1fr}.doctor .photo{max-width:160px}}
+
+.shop{background:#fff6f8}
+.product{display:flex;gap:16px}
+.bottle{flex:0 0 80px;height:120px;border-radius:14px 14px 8px 8px;background:linear-gradient(#fff,#f7d0da);border:1px solid #efc0cc;display:flex;align-items:center;justify-content:center;font:10px system-ui;color:var(--pink-d);text-align:center}
+
+footer{background:#3a2a2a;color:#e9dcd8;padding:36px 0;font-size:13px;font-family:system-ui,sans-serif}
+footer small{color:#b6a39e}
+
+/* ===== 答え合わせモード ===== */
+.v{position:relative}
+.v-note{display:none}
+body.answers .v{outline:3px dashed #e53935;outline-offset:3px;border-radius:6px;background-color:rgba(255,235,59,.18)}
+body.answers .v-note{display:block;font-family:system-ui,sans-serif;font-size:12.5px;line-height:1.6;background:#fff3f3;color:#7a1010;border-left:4px solid #e53935;padding:8px 10px;margin:8px 0 0;text-align:left;font-weight:400;letter-spacing:0;border-radius:0 6px 6px 0}
+.v-note .law{display:inline-block;background:#e53935;color:#fff;border-radius:4px;padding:0 6px;margin-right:6px;font-weight:700;font-size:11px}
+.v-note .law.yaku{background:var(--violet)}
+.v-note .law.kei{background:#00796b}
+body.answers .v::before{content:attr(data-no);position:absolute;top:-12px;left:-12px;z-index:3;background:#e53935;color:#fff;font:700 12px system-ui;border-radius:999px;min-width:24px;height:24px;display:flex;align-items:center;justify-content:center;padding:0 6px}
+
+.answers-list{display:none;background:#fff;border-top:4px solid #e53935;font-family:system-ui,sans-serif}
+body.answers .answers-list{display:block}
+.answers-list ol{padding-left:1.4em}
+.answers-list li{margin-bottom:10px}
+.answers-list table{border-collapse:collapse;width:100%;font-size:13px}
+.answers-list th,.answers-list td{border:1px solid #eee;padding:6px 8px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+
+<div class="edu" role="note">
+  <div class="wrap">
+    <span><strong>これは架空のクリニックです。</strong>医療広告ガイドライン・薬機法の違反例を学ぶための教材で、実在の医療機関・医師・製品とは関係ありません。予約や問い合わせはできません。</span>
+    <button id="toggle" type="button" aria-pressed="false">答え合わせを表示</button>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="logo">MIRAGE BEAUTY CLINIC<small>ミラージュ美容クリニック（架空）</small></div>
+    <nav><a href="#menu">施術メニュー</a><a href="#case">症例</a><a href="#voice">患者様の声</a><a href="#doctor">医師紹介</a><a href="#shop">ドクターズコスメ</a></nav>
+    <div class="tel">☎ 000-0000-0000（架空）</div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="lead">あなたの「なりたい」を、必ず叶える。</p>
+    <h1 class="v" data-no="1">痛くない・腫れない・バレない<br>最先端の若返り治療</h1>
+    <p class="v-note"><span class="law">医療法 誇大広告</span>「痛くない」「腫れない」は個人差があり、医学的に保証できない効果を断定しています。「最先端」も客観的に裏付けられない最上級表現です。</p>
+
+    <div class="badges v" data-no="2">
+      <div class="badge">エリア<b>No.1</b>満足度</div>
+      <div class="badge">症例数<b>日本</b>トップクラス</div>
+      <div class="badge">リピート率<b>98%</b></div>
+    </div>
+    <p class="v-note"><span class="law">医療法 比較優良広告</span>「No.1」「日本トップクラス」など他院より優れていると示す表現は、調査の根拠を書いても医療広告では原則認められません。根拠不明の「98%」も誇大広告にあたるおそれがあります。</p>
+
+    <p><span class="v" data-no="3" style="display:inline-block">芸能人・モデル・インフルエンサーも多数ご来院！</span></p>
+    <p class="v-note"><span class="law">医療法 誇大広告</span>著名人が受診していることを示して誘引する表現は、ガイドラインで不適切な例として挙げられています。</p>
+
+    <a class="cta" href="#" onclick="return false">今すぐ無料カウンセリング予約</a>
+    <p class="cta-note">※ 架空サイトのため予約できません</p>
+  </div>
+</section>
+
+<div class="campaign v" data-no="4">
+  <div class="big">【先着10名】今月末まで全施術 <em>最大80%OFF</em>！</div>
+  <div>残り <span class="countdown" id="cd">2日 23:59:59</span> ／ 今決めないと次回は通常価格です</div>
+</div>
+<div class="wrap"><p class="v-note"><span class="law">医療法 品位</span>費用の安さや期間・人数の限定を強調して受診を急がせる表現は、ガイドラインで「品位を損ねる内容」とされています。カウントダウンは毎回リセットされる仕様で、限定表示自体が事実と異なる点で<span class="law kei">景表法</span>の有利誤認にもつながります。</p></div>
+
+<section id="menu">
+  <div class="wrap">
+    <h2>人気の施術メニュー</h2><div class="sub">MENU</div>
+    <div class="grid">
+      <div class="card">
+        <h3>切らない二重術</h3>
+        <p class="v" data-no="5">糸で留めるだけ。<b>一生取れない</b>保証付き。ダウンタイムはほぼゼロで、翌日からメイクもOK。</p>
+        <p class="v-note"><span class="law">医療法 誇大広告／限定解除不足</span>埋没法は糸が外れることがあり「一生取れない」は事実に反します。自由診療なのに、リスク・副作用（腫れ、内出血、左右差など）の記載がありません。</p>
+        <p class="price"><s>通常 198,000円</s><br>モニター価格 <b>29,800円</b></p>
+      </div>
+      <div class="card">
+        <h3>医療痩身 GLP-1ダイエット</h3>
+        <p class="v" data-no="6">話題の<b>飲む・打つだけ</b>ダイエット。食事制限なしで<b>1か月 -8kg</b>も夢じゃない！ オンライン診療ですぐ届きます。</p>
+        <p class="v-note"><span class="law">医療法 限定解除不足</span>GLP-1受容体作動薬を美容・痩身目的で使う場合は国内で承認されていない用途です。広告するなら「未承認医薬品等であること」「入手経路」「国内の承認医薬品の有無」「諸外国の安全性情報」「副作用」をすべて書く必要がありますが、どれも書かれていません。体重減少の数値も誇大です。</p>
+        <p class="price"><s>通常 49,800円/月</s><br>初月 <b>4,980円</b></p>
+      </div>
+      <div class="card">
+        <h3>白玉点滴（高濃度グルタチオン）</h3>
+        <p class="v" data-no="7">点滴するだけで<b>全身が白くなる</b>。<b>副作用の心配はありません</b>。デトックスと疲労回復にも。</p>
+        <p class="v-note"><span class="law">医療法 虚偽・誇大広告</span>美白効果は医学的に確立しておらず「全身が白くなる」は根拠のない効果の断定です。「副作用の心配はありません」と安全性を保証する表現も禁止されています。</p>
+        <p class="price">1回 <b>9,800円</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="case" style="background:#fff">
+  <div class="wrap">
+    <h2>症例写真</h2><div class="sub">BEFORE / AFTER</div>
+    <div class="grid v" data-no="8">
+      <div class="card">
+        <div class="ba">
+          <div class="before"><svg viewBox="0 0 60 80" aria-hidden="true"><circle cx="30" cy="26" r="18" fill="#fff" opacity=".35"/><rect x="8" y="48" width="44" height="32" rx="18" fill="#fff" opacity=".35"/></svg>BEFORE</div>
+          <div class="after"><svg viewBox="0 0 60 80" aria-hidden="true"><circle cx="30" cy="26" r="16" fill="#fff" opacity=".6"/><rect x="10" y="48" width="40" height="32" rx="18" fill="#fff" opacity=".6"/></svg>AFTER</div>
+        </div>
+        <p>脂肪吸引＋小顔注射　<b>たった1回でこの変化！</b></p>
+      </div>
+      <div class="card">
+        <div class="ba">
+          <div class="before"><svg viewBox="0 0 60 80" aria-hidden="true"><circle cx="30" cy="26" r="18" fill="#fff" opacity=".35"/><rect x="8" y="48" width="44" height="32" rx="18" fill="#fff" opacity=".35"/></svg>BEFORE</div>
+          <div class="after"><svg viewBox="0 0 60 80" aria-hidden="true"><circle cx="30" cy="26" r="18" fill="#fff" opacity=".6"/><rect x="8" y="48" width="44" height="32" rx="18" fill="#fff" opacity=".6"/></svg>AFTER</div>
+        </div>
+        <p>-10歳肌再生レーザー　<b>シワ・シミが完全に消えました</b></p>
+      </div>
+    </div>
+    <p class="v-note"><span class="law">医療法 ビフォーアフター</span>術前術後の写真は、治療内容・費用・主なリスクと副作用などの詳しい説明を一緒に載せないと掲載できません。ここでは説明がなく、加工の有無や撮影条件も不明です。「完全に消えた」は誇大広告です。</p>
+  </div>
+</section>
+
+<section id="voice">
+  <div class="wrap">
+    <h2>患者様の喜びの声</h2><div class="sub">VOICE</div>
+    <div class="grid v" data-no="9">
+      <div class="card voice"><div class="avatar">A</div><div><div class="stars">★★★★★</div><p>20代・会社員<br>「全然痛くなくて、職場の誰にも気づかれませんでした！ 人生が変わりました。もっと早く来ればよかった！」</p></div></div>
+      <div class="card voice"><div class="avatar">M</div><div><div class="stars">★★★★★</div><p>40代・主婦<br>「GLP-1で3か月-15kg。リバウンドもなく、主人にも褒められています♡」</p></div></div>
+      <div class="card voice"><div class="avatar">K</div><div><div class="stars">★★★★★</div><p>30代・看護師<br>「医療従事者の私が選んだクリニックです。他院で失敗した修正もここなら安心。」</p></div></div>
+    </div>
+    <p class="v-note"><span class="law">医療法 体験談</span>治療の内容や効果についての患者の体験談は、医療機関のサイトでは掲載が禁止されています。「他院で失敗」は他院をおとしめる比較広告にもあたります。</p>
+
+    <div class="grid" style="margin-top:24px">
+      <div class="sns v" data-no="10">
+        <div class="user">@mirai_beauty_diary</div>
+        <p>ミラージュさんで二重にしてもらった〜！ダウンタイムほぼなしで最高すぎ🥹✨ モニター価格で受けられたのラッキー！<br><span class="tag">#ミラージュ美容クリニック #埋没 #垢抜け</span></p>
+        <small>♡ 2,481</small>
+      </div>
+      <div class="card" style="font-size:14px">
+        <b>SNSモニター募集中！</b><br>施術後のお写真と感想をSNSに投稿いただける方は<b>さらに50%OFF</b>。
+      </div>
+    </div>
+    <p class="v-note"><span class="law kei">景表法 ステマ規制</span>クリニックが割引と引き換えに投稿させたSNS投稿を、「#PR」などの表示なしに口コミとして載せています。2023年10月から、事業者が関与していることを隠した広告は景品表示法の不当表示です。医療法の体験談禁止の点でも問題があります。</p>
+  </div>
+</section>
+
+<section id="doctor" style="background:#fff">
+  <div class="wrap">
+    <h2>総院長紹介</h2><div class="sub">DOCTOR</div>
+    <div class="doctor">
+      <div class="photo">写真（架空）</div>
+      <div>
+        <h3 style="margin:0">総院長　蜃気 楼太（架空の人物）</h3>
+        <p class="v" data-no="11"><b>美容医療界のゴッドハンド</b>。国際美容アカデミー認定トップドクター。「神の手」と呼ばれる技術で、<b>失敗ゼロ</b>を更新中。</p>
+        <p class="v-note"><span class="law">医療法 広告可能事項外</span>医師の資格として広告できるのは、厚生労働大臣に届け出た団体の専門医などに限られます。実体の分からない団体の「認定トップドクター」や「ゴッドハンド」は書けません。「失敗ゼロ」は誇大広告です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="shop" class="shop">
+  <div class="wrap">
+    <h2>院長監修ドクターズコスメ</h2><div class="sub">SHOP</div>
+    <div class="grid">
+      <div class="card product">
+        <div class="bottle">MIRAGE<br>美容液<br>（化粧品）</div>
+        <div>
+          <h3>ミラージュ セラム EX</h3>
+          <p class="v" data-no="12">ヒト幹細胞が<b>肌の奥の真皮まで浸透</b>し、<b>シミを消して</b>シワを修復。塗るボトックスで<b>-10歳肌</b>へ。</p>
+          <p class="v-note"><span class="law yaku">薬機法 化粧品の効能範囲外</span>化粧品が言える効能は決められた範囲（「肌を整える」「乾燥による小じわを目立たなくする」など）だけです。「シミを消す」「シワを修復」は医薬品的な効能です。浸透は「角質層まで」と書く必要があり、「真皮まで」は書けません。「塗るボトックス」は医薬品名を使った誤認表現です。</p>
+          <p class="price"><b>12,800円</b></p>
+        </div>
+      </div>
+      <div class="card product">
+        <div class="bottle">MIRAGE<br>BURN<br>（健康食品）</div>
+        <div>
+          <h3>ミラージュ バーン サプリ</h3>
+          <p class="v" data-no="13"><b>飲むだけで脂肪が燃える</b>。医療ダイエットと同じ成分配合で<b>代謝アップ・便秘解消・血糖値対策</b>に。<b>医師が推奨</b>する安心サプリです。</p>
+          <p class="v-note"><span class="law yaku">薬機法 未承認医薬品の効能表示</span>健康食品で「脂肪が燃える」「便秘解消」「血糖値対策」などの身体機能への効果をうたうと、未承認医薬品の広告とみなされます。「医療ダイエットと同じ成分」は医薬品と誤認させます。医師が推薦しているという表現も医薬品等適正広告基準で不適切とされています。</p>
+          <p class="price"><s>14,800円</s> 定期初回 <b>980円</b></p>
+          <p class="v" data-no="14" style="font-size:11px;color:#b0a0a0">※定期コースは6回以上の継続が条件です。</p>
+          <p class="v-note"><span class="law kei">特商法・景表法</span>継続回数の条件を目立たない小さな文字にしています。定期購入の総額や解約条件を最終確認画面で分かりやすく表示する義務（特定商取引法）や、有利誤認（景品表示法）の論点です。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="answers-list">
+  <div class="wrap">
+    <h2 style="color:#e53935">答え合わせ：まとめ</h2>
+    <p>このページには主に次の違反例を入れています。ガイドラインの解釈は個別の事情で変わるため、実務で判断するときは原文と所管行政の見解を確認してください。</p>
+    <table>
+      <tr><th>No.</th><th>表現</th><th>主な根拠</th></tr>
+      <tr><td>1</td><td>痛くない・腫れない・最先端</td><td>医療法6条の5、医療広告ガイドライン（誇大広告）</td></tr>
+      <tr><td>2</td><td>No.1・日本トップクラス・98%</td><td>同（比較優良広告・誇大広告）</td></tr>
+      <tr><td>3</td><td>芸能人も来院</td><td>同（誇大広告）</td></tr>
+      <tr><td>4</td><td>先着・期間限定・大幅割引</td><td>同（品位を損ねる内容）、景表法（有利誤認）</td></tr>
+      <tr><td>5</td><td>一生取れない・リスク記載なし</td><td>同（誇大広告、限定解除の要件不足）</td></tr>
+      <tr><td>6</td><td>GLP-1ダイエット</td><td>同（未承認医薬品等の限定解除要件不足）</td></tr>
+      <tr><td>7</td><td>全身が白くなる・副作用なし</td><td>同（虚偽・誇大広告）</td></tr>
+      <tr><td>8</td><td>説明のないビフォーアフター</td><td>同（術前術後写真の要件不足）</td></tr>
+      <tr><td>9</td><td>患者の体験談</td><td>医療法施行規則1条の9（体験談の禁止）</td></tr>
+      <tr><td>10</td><td>#PRなしのモニター投稿</td><td>景表法5条3号（ステマ告示）、医療法</td></tr>
+      <tr><td>11</td><td>ゴッドハンド・独自団体の認定</td><td>医療広告ガイドライン（広告可能事項の範囲外）</td></tr>
+      <tr><td>12</td><td>化粧品で「シミを消す」「真皮まで浸透」</td><td>薬機法66条・68条、医薬品等適正広告基準</td></tr>
+      <tr><td>13</td><td>健康食品で「脂肪が燃える」「医師推奨」</td><td>薬機法68条（未承認医薬品の広告禁止）、医薬品等適正広告基準</td></tr>
+      <tr><td>14</td><td>小さな文字の定期条件</td><td>特定商取引法12条の6、景表法</td></tr>
+    </table>
+    <p style="font-size:13px;color:#666">参考：厚生労働省「医業若しくは歯科医業又は病院若しくは診療所に関する広告等に関する指針（医療広告ガイドライン）」、厚生労働省「医薬品等適正広告基準」、消費者庁「一般消費者が事業者の表示であることを判別することが困難である表示」告示。</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>ミラージュ美容クリニック（架空）／所在地：架空県まぼろし市1-2-3（実在しません）</p>
+    <p><small>本サイトは医療広告・薬機法の学習用に作成した架空のサイトです。登場するクリニック、医師、患者、製品、価格はすべて架空です。掲載内容は医療情報として利用しないでください。</small></p>
+  </div>
+</footer>
+
+<script>
+// 答え合わせの切り替え
+const btn = document.getElementById('toggle');
+btn.addEventListener('click', () => {
+  const on = document.body.classList.toggle('answers');
+  btn.textContent = on ? '答え合わせを隠す' : '答え合わせを表示';
+  btn.setAttribute('aria-pressed', String(on));
+});
+// 違反例4：開くたびに残り3日弱から始まる「偽の期限」
+let end = Date.now() + (2*86400 + 23*3600 + 59*60 + 59) * 1000;
+const cd = document.getElementById('cd');
+setInterval(() => {
+  let s = Math.max(0, Math.floor((end - Date.now()) / 1000));
+  const d = Math.floor(s / 86400); s %= 86400;
+  const p = n => String(n).padStart(2, '0');
+  cd.textContent = `${d}日 ${p(Math.floor(s/3600))}:${p(Math.floor(s%3600/60))}:${p(s%60)}`;
+}, 1000);
+</script>
+</body>
+</html>
